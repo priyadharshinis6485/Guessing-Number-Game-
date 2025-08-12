@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Over - Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">Game Over</div>
+      <div class="message">
+        The correct number was:<br />
+        <div class="correct-number" id="correct-number">42</div>
+        Better luck next time!<br />
+        <br />
+      </div>
+      <a href="index.html" class="button">Try Again</a>
+    </div>
+    <script>
+      // Get the correct number from URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const correctNumber = urlParams.get("number");
+      if (correctNumber) {
+        document.getElementById("correct-number").textContent = correctNumber;
+      }
+    </script>
+  </body>
+</html>

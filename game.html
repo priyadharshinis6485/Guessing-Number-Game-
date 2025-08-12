@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess the Number Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- input get  -->
+      <h1>I have a number in my mind between 1 to 100 - can you guess it?</h1>
+      <div class="input-container">
+        <input type="text" id="num" placeholder="Enter you guess" />
+        <br /><br />
+        <div class="button" id="submit">Submit</div>
+        <br />
+      </div>
+      <!-- text showing the result  -->
+      <div id="live-text">Live: <span id="liveNo">5</span></div>
+      <div id="message"></div>
+    </div>
+    <script src="game.js"></script>
+    <script src="lose.html"></script>
+    <script src="win.html"></script>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>You Won! - Number Guessing Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="logo">You Won!</div>
+      <div class="message">
+        Congratulations! You guessed the correct number.
+        <div class="correct-number" id="correct-number">42</div>
+      </div>
+      <a href="index.html" class="button">Play Again</a>
+    </div>
+    <script>
+      // Get the winning number from URL parameters
+      const urlParams = new URLSearchParams(window.location.search);
+      const winningNumber = urlParams.get("number");
+      if (winningNumber) {
+        document.getElementById("correct-number").textContent = winningNumber;
+      }
+    </script>
+  </body>
+</html>
